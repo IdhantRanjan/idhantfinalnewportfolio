@@ -88,11 +88,13 @@ export default function PreviouslyPage() {
       </ul>
 
       <p className="more">
-        on the side, building{" "}
-        <a href="/element-a-assistive-glasses.pdf">assistive glasses</a>{" "}
-        that warn blind and low-vision pedestrians about head- and chest-level obstacles a cane
-        passes under. 76% of the 38 people we surveyed said their current aid
-        doesn&apos;t catch them.
+        on the side, building assistive glasses that warn blind and low-vision
+        pedestrians about head- and chest-level obstacles a cane passes under. 76% of
+        the 38 people we surveyed said their current aid doesn&apos;t catch them.{" "}
+        <a href="/element-a-assistive-glasses.pdf">element a</a> is the problem and the
+        market,{" "}
+        <a href="/element-b-prior-solutions.pdf">element b</a> is the prior art &mdash;
+        5 patents and 5 products, what each one gets right and where it fails.
       </p>
 
     </main>

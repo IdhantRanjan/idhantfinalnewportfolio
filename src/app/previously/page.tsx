@@ -94,7 +94,10 @@ export default function PreviouslyPage() {
         <a href="/element-a-assistive-glasses.pdf">element a</a> is the problem and the
         market,{" "}
         <a href="/element-b-prior-solutions.pdf">element b</a>{" "}
-        is the prior art &mdash; 5 patents and 5 products, what each one gets right and where it fails.
+        is the prior art &mdash; 5 patents and 5 products, what each one gets right and
+        where it fails,{" "}
+        <a href="/element-c-requirements.pdf">element c</a>{" "}
+        is the spec &mdash; 12 requirements, each with the reasoning behind it.
       </p>
 
     </main>

@@ -1,9 +1,17 @@
-/* Arial on near-black, 512px column. Every link gets the same treatment:
-   body colour, underlined, dimming on hover — nav, inline and footer alike. */
-:root {
+/* Arial, 512px column. Every link gets the same treatment: body colour,
+   underlined, dimming on hover — nav, inline and footer alike.
+   Theme comes from data-theme on <html>, set before paint in layout.tsx. */
+:root,
+:root[data-theme="dark"] {
   --bg: #0a0a0a;
   --ink: #ededed;
   --dim: #6b7280;
+}
+
+:root[data-theme="light"] {
+  --bg: #faf9f7;
+  --ink: #1a1a1a;
+  --dim: #787f8a;
 }
 
 *,
@@ -64,6 +72,11 @@ ul {
   margin: 0 0 20px;
 }
 
+/* a paragraph that introduces a list sits closer to it */
+p + ul {
+  margin-top: -12px;
+}
+
 li {
   position: relative;
   padding-left: 14px;
@@ -114,6 +127,24 @@ li::before {
   line-height: 16px;
 }
 
+/* sits level with the name, against the right edge of the column */
+.toggle {
+  position: fixed;
+  top: 124px;
+  left: calc(50% + 240px);
+  display: flex;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--dim);
+  cursor: pointer;
+  transition: color 0.12s ease;
+}
+
+.toggle:hover {
+  color: var(--ink);
+}
+
 /* back link on the inner pages */
 .back {
   margin-bottom: 32px;
@@ -147,6 +178,12 @@ li::before {
   .detail {
     width: auto;
     padding: 56px 20px 72px;
+  }
+
+  .toggle {
+    top: 56px;
+    left: auto;
+    right: 20px;
   }
 
   a {

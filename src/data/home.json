@@ -2,37 +2,32 @@
   "blocks": [
     {
       "type": "p",
-      "html": "hi im idhant, cofounder &amp; ceo @ <a href=\"https://duetlabs.co\">duet labs</a> (a16z sr008). we've raised $1.5m to bring <a href=\"https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf\">the bitter lesson</a> to multiactor robotics."
+      "html": "civilization is perhaps the most compelling demonstration of what happens when billions of autonomous agents work together. i suspect much of what we attribute to human intelligence is actually a consequence of our ability to collaborate. we’ve raised $1.5m @ <a href=\"https://duetlabs.co\">duet</a> to explore what this means for machines."
     },
     {
       "type": "p",
-      "html": "before duet i:"
+      "html": "hi, i’m idhant, cofounder &amp; ceo @ <a href=\"https://duetlabs.co\">duet labs</a> (a16z sr008)."
+    },
+    {
+      "type": "p",
+      "html": "before duet, i:"
     },
     {
       "type": "ul",
       "items": [
-        "won the <a href=\"https://conrad.spacecenter.org/2026-awards/\">conrad challenge</a>, <a href=\"https://blueoceancompetition.org/2025-2026-winners/\">blue ocean</a>, isef sf solving <a href=\"https://www.vocl.dev/\">ALS</a>",
-        "published my research in <a href=\"https://ieeexplore.ieee.org/document/11685081\">IEEE</a> &amp; <a href=\"https://neurips.cc/virtual/2026/loc/atlanta/171462\">neurips</a> @ northwestern",
-        "<a href=\"https://labs.feinberg.northwestern.edu/parvez/index.html\">applied ml to cancer research</a>",
-        "co-founded <a href=\"https://www.buildabiz.org/\">a financial literacy nonprofit</a> for 8000+ kids"
+        "built <a href=\"https://www.vocl.dev/\">a voice</a> for people with als",
+        "published research in <a href=\"https://ieeexplore.ieee.org/document/11685081\">ieee</a> + <a href=\"https://neurips.cc/virtual/2026/loc/atlanta/171462\">neurips</a> @ northwestern",
+        "applied <a href=\"https://labs.feinberg.northwestern.edu/parvez/index.html\">ml to cancer research</a>"
       ]
     },
     {
       "type": "p",
-      "html": "humanity's greatest achievement will come from teaching robots to collaborate with us, and each other."
+      "html": "duet is a bet on collaboration as a scaling law for machine intelligence. in pursuit of solving collaboration, im a z fellow &amp; a pareto fellow. i also <a href=\"/writing\">write</a> &amp; <a href=\"/previously\">build other things</a>."
     },
     {
       "type": "p",
-      "html": "in pursuit of solving collaboration, im a z fellow &amp; a pareto fellow. i also <a href=\"/writing\">write</a> &amp; <a href=\"/previously\">build other things</a>."
-    },
-    {
-      "type": "p",
-      "html": "<em>Made weak by time and fate, but strong in will<br />To strive, to seek, to find, and not to yield.</em>",
-      "cls": "tail"
-    },
-    {
-      "type": "p",
-      "html": "<a href=\"mailto:idhant@duetlabs.co\">idhant@duetlabs.co</a> | <a href=\"https://github.com/IdhantRanjan\">github</a> | <a href=\"https://www.linkedin.com/in/idhant-ranjan-078104254\">linkedin</a> | <a href=\"https://scholar.google.com/citations?user=Hh1nMCkAAAAJ&amp;hl=en\">scholar</a>"
+      "cls": "quote",
+      "html": "let the great world spin for ever down the ringing grooves of change."
     }
   ]
 }

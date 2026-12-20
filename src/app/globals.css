@@ -1,12 +1,9 @@
-/* Ink rose: warm black ground, EB Garamond, terracotta for anything live. */
+/* Arial on near-black, 512px column. Every link gets the same treatment:
+   body colour, underlined, dimming on hover — nav, inline and footer alike. */
 :root {
-  --bg: #10100f;
-  --ink: #e8e4dc;
-  --muted: #7d766a;
-  --acc: #d98c70;
-  --accdim: #7d4e3c;
-  --hl: #281913;
-  --rule: #241f18;
+  --bg: #0a0a0a;
+  --ink: #ededed;
+  --dim: #6b7280;
 }
 
 *,
@@ -29,182 +26,130 @@ html {
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-eb-garamond), Georgia, "Times New Roman", Times, serif;
-  font-size: 17px;
-  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 main {
-  /* Sized so the intro holds one line: it needs 664px, and this leaves
-     ~40px spare to absorb the wider Georgia fallback if the webfont
-     fails and minor cross-platform rendering differences. */
-  max-width: 752px;
+  width: 512px;
   margin: 0 auto;
-  padding: 40px 24px 40px;
-}
-
-/* A hairline sets the quote and the contact line apart from the rest. */
-.tail {
-  border-top: 1px solid var(--rule);
-  padding-top: 1.45em;
+  padding: 124px 0 120px;
 }
 
 p {
-  margin-bottom: 0.72em;
+  margin-bottom: 20px;
 }
 
-.footer {
-  margin-top: 1.9em;
+p:last-child {
+  margin-bottom: 0;
 }
 
-.more {
-  margin-top: 0.5em;
+/* one link style everywhere */
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.12s ease;
 }
 
-/* Impulse-style bullets: no native marker, muted dot via ::before */
+a:hover {
+  color: var(--dim);
+}
+
 ul {
   list-style: none;
-  padding-left: 0;
-  margin-bottom: 0.95em;
+  margin: 0 0 20px;
 }
 
 li {
   position: relative;
-  padding-left: 1.18em;
-  margin-bottom: 0.28em;
+  padding-left: 14px;
+  margin-bottom: 2px;
 }
 
 li::before {
-  content: "\2022";
+  content: "\2013";
   position: absolute;
   left: 0;
-  color: var(--accdim);
+  color: var(--dim);
 }
 
-strong {
-  font-weight: 700;
+/* name and the two section links at the top */
+.head {
+  margin-bottom: 32px;
 }
 
-a {
-  color: var(--acc);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 2px;
-  text-decoration-color: var(--accdim);
-  border-radius: 2px;
-  padding: 0 1px;
-  margin: 0 -1px;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-  transition: background-color 0.12s ease, text-decoration-color 0.12s ease;
+.name {
+  margin-bottom: 2px;
 }
 
-a:hover {
-  background-color: var(--hl);
-  text-decoration-color: var(--acc);
+.nav {
+  display: flex;
+  gap: 12px;
 }
 
-/* Detail pages */
+.nav a {
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.quote {
+  color: var(--dim);
+  margin-top: 32px;
+}
+
+.links {
+  margin-top: 32px;
+}
+
+.links p {
+  margin-bottom: 2px;
+}
+
+.links a {
+  font-size: 12px;
+  line-height: 16px;
+}
+
+/* back link on the inner pages */
+.back {
+  margin-bottom: 32px;
+}
+
+.back a {
+  font-size: 12px;
+  line-height: 16px;
+}
+
 .detail {
-  padding: 72px 24px 96px;
-}
-
-.detail p {
-  margin-bottom: 14px;
+  padding: 124px 0 120px;
 }
 
 .detail-head {
-  font-weight: 600;
-  margin-top: 32px;
-  margin-bottom: 3px;
-}
-
-.back {
-  font-size: 13px;
-}
-
-/* Essay pages — roomier for reading */
-.essay {
-  max-width: 620px;
+  margin-top: 28px;
+  margin-bottom: 2px;
+  color: var(--dim);
 }
 
 .essay p {
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
-/* Phones and small tablets */
-@media (max-width: 640px) {
-  body {
-    font-size: 15px;
-    line-height: 1.6;
-  }
+.more {
+  margin-top: 20px;
+}
 
-  main {
-    padding: 28px 20px 48px;
-  }
-
-  li {
-    margin-bottom: 7px;
-  }
-
-  .detail,
-  .essay {
-    padding: 28px 20px 56px;
-  }
-
-  .essay p {
-    margin-bottom: 16px;
+@media (max-width: 600px) {
+  main,
+  .detail {
+    width: auto;
+    padding: 56px 20px 72px;
   }
 
   a {
     overflow-wrap: break-word;
-    word-break: break-word;
-  }
-}
-
-
-/* Animated mark — two arms, drawn as characters. Sits above the intro. */
-.fig {
-  /* The renderer holds a fixed character grid, so the canvas is always
-     0.554x as tall as it is wide. The rest of the page costs a fixed
-     amount, which leaves this much width before it starts to scroll.
-     Capped at 704px — the full width of the text column, Andrew's
-     treatment. Retuned whenever copy is added or removed. */
-  width: clamp(240px, calc(180.5vh - 1029px), 704px);
-  margin: 0 auto 26px;
-  line-height: 0;
-}
-
-.fig-btn {
-  display: block;
-  width: 100%;
-  border: 0;
-  background: none;
-  padding: 0;
-  cursor: pointer;
-}
-
-.fig canvas {
-  display: block;
-  width: 100%;
-}
-
-figcaption {
-  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  font-size: 11px;
-  line-height: 1.4;
-  color: var(--accdim);
-  margin-top: 9px;
-  text-align: center;
-  text-transform: lowercase;
-  white-space: nowrap;
-}
-
-@media (max-width: 640px) {
-  .fig {
-    width: 100%;
-    margin-bottom: 22px;
   }
 }
